@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Términos y Condiciones - NicaSol</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            background: linear-gradient(135deg, #0a274a 0%, #114b86 100%);
+            color: #333;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #114b86 0%, #f5a623 100%);
+            padding: 60px 40px;
+            text-align: center;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+        }
+
+        .header .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .content {
+            padding: 50px 40px;
+        }
+
+        .section {
+            background: #f5f9ff;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-left: 5px solid #114b86;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .section h2 {
+            color: #0a274a;
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section h2::before {
+            content: "✦";
+            color: #f5a623;
+            font-size: 1.2rem;
+        }
+
+        .section p {
+            color: #555;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .section li {
+            background: white;
+            margin: 15px 0;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+            border-left: 4px solid #f5a623;
+            position: relative;
+        }
+
+        .section li::before {
+            content: "●";
+            color: #f5a623;
+            position: absolute;
+            left: -10px;
+            top: 20px;
+            background: white;
+            padding: 0 5px;
+        }
+
+        .section strong {
+            color: #0a274a;
+        }
+
+        .terms-section {
+            background: #fff;
+            border-radius: 15px;
+            padding: 40px;
+            margin: 30px 0;
+            border: 2px solid #e8f1fd;
+        }
+
+        .terms-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #e8f1fd;
+        }
+
+        .terms-header h1 {
+            color: #0a274a;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .terms-header .update-date {
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
+        .terms-header .welcome {
+            color: #555;
+            margin-top: 20px;
+            font-size: 1.1rem;
+        }
+
+        .term-item {
+            background: #f5f9ff;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-left: 4px solid #114b86;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .term-item h2 {
+            color: #114b86;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .term-item h2::before {
+            content: attr(data-number);
+            background: #114b86;
+            color: white;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .term-item ul {
+            list-style: none;
+            padding-left: 0;
+            margin-top: 10px;
+        }
+
+        .term-item li {
+            background: white;
+            margin: 12px 0;
+            padding: 16px 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+            border-left: 4px solid #f5a623;
+        }
+
+        .important-note {
+            background: linear-gradient(135deg, #f5a623 0%, #ffd27f 100%);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+            text-align: center;
+            color: #3a2700;
+            box-shadow: 0 10px 30px rgba(245, 166, 35, 0.3);
+        }
+
+        .important-note h2 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        .important-note strong {
+            color: #1a1200;
+        }
+
+        .divider {
+            height: 3px;
+            background: linear-gradient(90deg, #114b86, #f5a623);
+            border: none;
+            margin: 50px 0;
+            border-radius: 2px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px 40px 40px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+
+        .footer a {
+            color: #114b86;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .header {
+                padding: 40px 20px;
+            }
+
+            .header h1 {
+                font-size: 1.6rem;
+            }
+
+            .content {
+                padding: 30px 20px;
+            }
+
+            .section, .terms-section, .term-item {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>☀️ NicaSol – Calculadora de sistemas solares</h1>
+            <div class="subtitle">Dimensiona paneles, inversor y baterías para tu hogar o negocio en Nicaragua</div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <p>NicaSol es una aplicación diseñada para ayudarte a <strong>dimensionar sistemas de energía solar fotovoltaica</strong> de forma rápida y sencilla, pensada para usuarios residenciales y comerciales en Nicaragua.</p>
+                <p>Con esta herramienta podés estimar cuántos paneles, qué capacidad de inversor y qué tamaño de banco de baterías necesitás, a partir de tu consumo mensual o de los equipos de tu hogar.</p>
+                <p>Ideal para <strong>familias, pequeños negocios, técnicos e instaladores</strong> que buscan una estimación práctica antes de invertir en energía solar.</p>
+            </div>
+
+            <div class="section">
+                <h2>🧩 Funciones principales</h2>
+                <ul>
+                    <li><strong>Cálculo por factura:</strong> Estimación del sistema a partir del consumo mensual en kWh de tu recibo de DISNORTE-DISSUR.</li>
+                    <li><strong>Cálculo por equipos:</strong> Selección de aparatos del hogar, cantidad y horas de uso para estimar el consumo diario.</li>
+                    <li><strong>Dimensionamiento:</strong> Cálculo de paneles, inversor (kW/kVA) y banco de baterías (Ah).</li>
+                    <li><strong>Configuración:</strong> Zona del país (Pacífico, Central, Caribe), voltaje del sistema, días de autonomía y tecnología de batería.</li>
+                    <li><strong>Guía de orientación:</strong> Recomendaciones de ángulo e inclinación de paneles para Nicaragua.</li>
+                </ul>
+            </div>
+
+            <div class="important-note">
+                <h2>🔐 Importante</h2>
+                <p>NicaSol es una <strong>herramienta de cálculo y estimación</strong> que funciona completamente <strong>offline</strong>. No procesa pagos, no vende equipos ni servicios, y no recopila datos personales. Los resultados son <strong>orientativos</strong> y no sustituyen el diseño ni la instalación realizada por un profesional certificado.</p>
+            </div>
+
+            <hr class="divider">
+
+            <div class="terms-section">
+                <div class="terms-header">
+                    <h1>📄 Términos y Condiciones</h1>
+                    <div class="update-date"><strong>Última actualización:</strong> 2026-06-22</div>
+                    <div class="welcome">Bienvenido a NicaSol. Al usar esta aplicación, aceptás los siguientes términos:</div>
+                </div>
+
+                <div class="term-item">
+                    <h2 data-number="1">Uso de la aplicación</h2>
+                    <p>NicaSol es una herramienta de <strong>cálculo y estimación</strong> para el dimensionamiento de sistemas de energía solar fotovoltaica. Está destinada a uso informativo y de planificación por parte de usuarios residenciales, comerciales y técnicos. No constituye una asesoría de ingeniería profesional.</p>
+                </div>
+
+                <div class="term-item">
+                    <h2 data-number="2">Naturaleza de los resultados</h2>
+                    <p>Los cálculos que ofrece la aplicación son <strong>estimaciones referenciales</strong> basadas en los datos ingresados por el usuario y en valores promedio de radiación solar para Nicaragua. Los resultados <strong>pueden variar</strong> según las condiciones reales del sitio, la calidad de los equipos y otros factores. Antes de comprar o instalar un sistema, consultá siempre con un <strong>instalador certificado</strong>.</p>
+                </div>
+
+                <div class="term-item">
+                    <h2 data-number="3">Funcionamiento offline</h2>
+                    <p>NicaSol funciona <strong>completamente sin conexión a internet</strong>. Todos los cálculos se realizan localmente en el dispositivo. La aplicación no requiere registro, cuenta de usuario ni conexión a servidores externos para operar.</p>
+                </div>
+
+                <div class="term-item">
+                    <h2 data-number="4">Privacidad y protección de datos</h2>
+                    <p>NicaSol prioriza la <strong>privacidad</strong> del usuario:</p>
+                    <ul>
+                        <li><strong>Sin recopilación de datos personales:</strong> La aplicación no solicita ni recopila nombre, correo, ubicación ni ningún dato personal identificable.</li>
+                        <li><strong>Sin transmisión a servidores:</strong> Los datos que ingresás (consumo, equipos, configuración) se procesan únicamente en tu dispositivo y no se envían a ningún servidor externo.</li>
+                        <li><strong>Sin rastreo ni publicidad de terceros:</strong> NicaSol no incorpora rastreadores de comportamiento ni vende información a terceros.</li>
+                        <li><strong>Control del usuario:</strong> Al desinstalar la aplicación, cualquier dato almacenado localmente se elimina del dispositivo.</li>
+                    </ul>
+                </div>
+
+                <div class="term-item">
+                    <h2 data-number="5">Propiedad intelectual</h2>
+                    <p>El nombre, el logotipo, el diseño y el contenido de NicaSol son propiedad de <strong>TotoLab</strong>. No está permitido copiar, redistribuir ni modificar la aplicación sin autorización previa.</p>
+                </div>
+
+                <div class="term-item">
+                    <h2 data-number="6">Limitación de responsabilidad</h2>
+                    <p>TotoLab no se responsabiliza por decisiones de compra, instalaciones, costos, daños o resultados derivados del uso de las estimaciones de la aplicación. NicaSol es únicamente una herramienta de apoyo para la planificación, y el usuario es responsable de verificar la información con un profesional antes de tomar decisiones.</p>
+                </div>
+
+                <div class="term-item">
+                    <h2 data-number="7">Cambios en los términos</h2>
+                    <p>Estos términos pueden actualizarse en futuras versiones de la aplicación. La fecha de "última actualización" indicada arriba refleja la versión vigente. El uso continuado de la aplicación implica la aceptación de los términos vigentes.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 TotoLab · NicaSol · Hecho en Nicaragua 🇳🇮</p>
+            <p>Para consultas: <a href="mailto:totolab2025@gmail.com">totolab2025@gmail.com</a></p>
+        </div>
+    </div>
+</body>
+</html>
