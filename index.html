@@ -277,13 +277,15 @@
                     <li><strong>Cálculo por equipos:</strong> Selección de aparatos del hogar, cantidad y horas de uso para estimar el consumo diario.</li>
                     <li><strong>Dimensionamiento:</strong> Cálculo de paneles, inversor (kW/kVA) y banco de baterías (Ah).</li>
                     <li><strong>Configuración:</strong> Zona del país (Pacífico, Central, Caribe), voltaje del sistema, días de autonomía y tecnología de batería.</li>
-                    <li><strong>Guía de orientación:</strong> Recomendaciones de ángulo e inclinación de paneles para Nicaragua.</li>
+                    <li><strong>Ahorro y proyección anual:</strong> Estimación del ahorro en córdobas según la tarifa, y proyección mes a mes de la generación durante un año.</li>
+                    <li><strong>Proformas:</strong> Generación de cotizaciones con lista de materiales y precios referenciales, que se guardan en tu propio dispositivo y podés exportar en PDF.</li>
+                    <li><strong>Ángulo y orientación:</strong> Inclinómetro y brújula en tiempo real usando los sensores de movimiento del teléfono, con vista opcional de cámara.</li>
                 </ul>
             </div>
 
             <div class="important-note">
                 <h2>🔐 Importante</h2>
-                <p>NicaSol es una <strong>herramienta de cálculo y estimación</strong> que funciona completamente <strong>offline</strong>. No procesa pagos, no vende equipos ni servicios, y no recopila datos personales. Los resultados son <strong>orientativos</strong> y no sustituyen el diseño ni la instalación realizada por un profesional certificado.</p>
+                <p>NicaSol es una <strong>herramienta de cálculo y estimación</strong> que funciona completamente <strong>offline</strong>. No procesa pagos ni vende equipos o servicios. Lo que escribís —tu consumo, tus simulaciones y los datos de cliente de una proforma— se guarda <strong>únicamente en tu dispositivo</strong> y la app no lo envía a ningún servidor. La única excepción es técnica: la vista de cámara incluye una librería de Google (ML Kit) que puede enviar a Google información del dispositivo y diagnósticos (ver sección 4). Los resultados y precios son <strong>orientativos</strong> y no sustituyen el diseño, la cotización ni la instalación realizada por un profesional certificado.</p>
             </div>
 
             <hr class="divider">
@@ -291,7 +293,7 @@
             <div class="terms-section">
                 <div class="terms-header">
                     <h1>📄 Términos y Condiciones</h1>
-                    <div class="update-date"><strong>Última actualización:</strong> 2026-06-22</div>
+                    <div class="update-date"><strong>Última actualización:</strong> 2026-09-18</div>
                     <div class="welcome">Bienvenido a NicaSol. Al usar esta aplicación, aceptás los siguientes términos:</div>
                 </div>
 
@@ -307,32 +309,52 @@
 
                 <div class="term-item">
                     <h2 data-number="3">Funcionamiento offline</h2>
-                    <p>NicaSol funciona <strong>completamente sin conexión a internet</strong>. Todos los cálculos se realizan localmente en el dispositivo. La aplicación no requiere registro, cuenta de usuario ni conexión a servidores externos para operar.</p>
+                    <p>NicaSol funciona <strong>completamente sin conexión a internet</strong>. Todos los cálculos se realizan localmente en el dispositivo. La aplicación no requiere registro, cuenta de usuario ni conexión a servidores externos para operar. Si el dispositivo tiene conexión, el componente de Google descrito en la sección 4 puede usarla por su cuenta.</p>
                 </div>
 
                 <div class="term-item">
                     <h2 data-number="4">Privacidad y protección de datos</h2>
                     <p>NicaSol prioriza la <strong>privacidad</strong> del usuario:</p>
                     <ul>
-                        <li><strong>Sin recopilación de datos personales:</strong> La aplicación no solicita ni recopila nombre, correo, ubicación ni ningún dato personal identificable.</li>
-                        <li><strong>Sin transmisión a servidores:</strong> Los datos que ingresás (consumo, equipos, configuración) se procesan únicamente en tu dispositivo y no se envían a ningún servidor externo.</li>
-                        <li><strong>Sin rastreo ni publicidad de terceros:</strong> NicaSol no incorpora rastreadores de comportamiento ni vende información a terceros.</li>
-                        <li><strong>Control del usuario:</strong> Al desinstalar la aplicación, cualquier dato almacenado localmente se elimina del dispositivo.</li>
+                        <li><strong>Sin cuentas ni registro:</strong> La aplicación no pide correo, contraseña ni ningún dato para funcionar. No hay perfiles de usuario.</li>
+                        <li><strong>Tus datos no salen del dispositivo:</strong> Los datos que ingresás (consumo, equipos, configuración, simulaciones, datos de cliente) se procesan y almacenan <strong>únicamente en tu dispositivo</strong>. NicaSol no los envía a ningún servidor, ni al desarrollador ni a terceros.</li>
+                        <li><strong>Datos de cliente en las proformas:</strong> Al generar una proforma podés escribir el nombre, el teléfono y la ubicación de un cliente. Esa información se guarda en el almacenamiento local del teléfono para que puedas consultarla después, y sólo sale del dispositivo cuando <strong>vos</strong> decidís compartir o exportar esa proforma.</li>
+                        <li><strong>Cámara:</strong> Se usa exclusivamente en el módulo de Ángulo y Orientación, y sólo cuando la activás manualmente, para mostrar en pantalla lo que enfoca el teléfono. <strong>No se toman fotos, no se graba video ni se guarda o transmite ninguna imagen.</strong></li>
+                        <li><strong>Sensores de movimiento:</strong> El acelerómetro y el magnetómetro se leen en tiempo real para calcular la inclinación y el rumbo. Esas lecturas no se almacenan ni se envían a ninguna parte.</li>
+                        <li><strong>Sin ubicación GPS:</strong> La aplicación no accede a la ubicación del dispositivo. La "zona del país" la elegís vos de una lista.</li>
+                        <li><strong>Componente de Google (ML Kit):</strong> La vista de cámara se basa en una librería que incluye <strong>Google ML Kit</strong>, el lector de códigos de barras de Google. NicaSol no usa la lectura de códigos, pero la librería forma parte de la aplicación y no se puede desactivar. Según Google, ML Kit puede recopilar y enviar a Google <strong>información del dispositivo</strong> (fabricante, modelo, versión del sistema), <strong>información de la app</strong> (nombre del paquete, versión) y <strong>métricas de rendimiento y códigos de error</strong>, con fines de diagnóstico y analítica de uso. Google indica que cifra estos datos en tránsito y no los transfiere a terceros. Esta información <strong>no incluye</strong> tus cálculos, tus proformas ni los datos de tus clientes. Detalle oficial: <a href="https://developers.google.com/ml-kit/android-data-disclosure">developers.google.com/ml-kit/android-data-disclosure</a>.</li>
+                        <li><strong>Sin publicidad ni venta de datos:</strong> NicaSol no incorpora publicidad ni rastreadores de comportamiento, y no vende información a nadie.</li>
+                        <li><strong>Control del usuario:</strong> Podés eliminar cualquier proforma desde la aplicación. Al desinstalarla, todos los datos almacenados localmente se borran del dispositivo. <strong>No existe respaldo en la nube</strong>: si desinstalás la app o perdés el teléfono, las proformas se pierden.</li>
+                        <li><strong>Responsabilidad sobre datos de terceros:</strong> Si guardás datos de otras personas en una proforma, sos vos quien decide qué información registrar y con quién compartirla.</li>
                     </ul>
                 </div>
 
                 <div class="term-item">
-                    <h2 data-number="5">Propiedad intelectual</h2>
+                    <h2 data-number="5">Permisos que solicita la aplicación</h2>
+                    <ul>
+                        <li><strong>Cámara:</strong> opcional. Sólo se pide cuando activás la vista de cámara en el módulo de orientación. Si lo negás, el resto de la aplicación funciona igual.</li>
+                        <li><strong>Sensores de movimiento:</strong> necesarios para el inclinómetro y la brújula del módulo de orientación.</li>
+                    </ul>
+                    <p>NicaSol no solicita permisos de ubicación, contactos, micrófono ni almacenamiento. Declara además los permisos estándar de conexión a internet, que Android concede sin preguntar: la app no los necesita para funcionar y los usa el componente de Google descrito en la sección 4.</p>
+                </div>
+
+                <div class="term-item">
+                    <h2 data-number="6">Precios y proformas</h2>
+                    <p>Las proformas que genera la aplicación usan <strong>precios referenciales de mercado</strong> incluidos en la app y una tarifa eléctrica de referencia, ambos sujetos a desactualización. Una proforma generada con NicaSol <strong>no constituye una oferta en firme</strong> de TotoLab ni de ningún proveedor, distribuidor o instalador, y no genera obligación comercial alguna. Verificá siempre los precios vigentes con tu proveedor antes de comprometer una compra.</p>
+                </div>
+
+                <div class="term-item">
+                    <h2 data-number="7">Propiedad intelectual</h2>
                     <p>El nombre, el logotipo, el diseño y el contenido de NicaSol son propiedad de <strong>TotoLab</strong>. No está permitido copiar, redistribuir ni modificar la aplicación sin autorización previa.</p>
                 </div>
 
                 <div class="term-item">
-                    <h2 data-number="6">Limitación de responsabilidad</h2>
+                    <h2 data-number="8">Limitación de responsabilidad</h2>
                     <p>TotoLab no se responsabiliza por decisiones de compra, instalaciones, costos, daños o resultados derivados del uso de las estimaciones de la aplicación. NicaSol es únicamente una herramienta de apoyo para la planificación, y el usuario es responsable de verificar la información con un profesional antes de tomar decisiones.</p>
                 </div>
 
                 <div class="term-item">
-                    <h2 data-number="7">Cambios en los términos</h2>
+                    <h2 data-number="9">Cambios en los términos</h2>
                     <p>Estos términos pueden actualizarse en futuras versiones de la aplicación. La fecha de "última actualización" indicada arriba refleja la versión vigente. El uso continuado de la aplicación implica la aceptación de los términos vigentes.</p>
                 </div>
             </div>
